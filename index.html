@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#120d0a">
+<meta name="format-detection" content="telephone=no">
+<title>結守のご縁むすび|今のご縁占い</title>
+<meta name="description" content="京都の町家「結守」のおばあが、今のご縁を読み解く無料のミニ占い。">
+<meta property="og:title" content="結守のご縁むすび|今のご縁占い">
+<meta property="og:description" content="気になる糸を選んでおくれ。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/hero/box.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="lantern" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <!-- 飾り用の部品(桜・結び) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="petalG" cx="50%" cy="85%" r="95%">
+        <stop offset="0" stop-color="#e98aa0"/><stop offset=".55" stop-color="#f6c3cf"/><stop offset="1" stop-color="#fff3f5"/>
+      </radialGradient>
+      <symbol id="blossom" viewBox="-50 -50 100 100">
+        <g id="petals5">
+          <path id="pt" d="M0 -4 C-14 -16 -20 -34 -9 -43 C-4 -41 -1 -38 0 -34 C1 -38 4 -41 9 -43 C20 -34 14 -16 0 -4Z" fill="url(#petalG)" stroke="#d9788f" stroke-width=".8"/>
+          <use href="#pt" transform="rotate(72)"/><use href="#pt" transform="rotate(144)"/><use href="#pt" transform="rotate(216)"/><use href="#pt" transform="rotate(288)"/>
+        </g>
+        <g stroke="#c8556f" stroke-width="1" stroke-linecap="round" fill="none">
+          <path d="M0 0 L0 -14"/><path d="M0 0 L12 -8"/><path d="M0 0 L-12 -8"/><path d="M0 0 L8 11"/><path d="M0 0 L-8 11"/>
+        </g>
+        <g fill="#e8b24a"><circle cx="0" cy="-15" r="2.2"/><circle cx="13" cy="-9" r="2.2"/><circle cx="-13" cy="-9" r="2.2"/><circle cx="9" cy="12" r="2.2"/><circle cx="-9" cy="12" r="2.2"/></g>
+        <circle r="3.5" fill="#d9788f"/>
+      </symbol>
+      <symbol id="mini-knot" viewBox="-20 -20 40 40">
+        <g fill="none" stroke="currentColor" stroke-width="2.6">
+          <ellipse cx="-9" cy="0" rx="9" ry="6.5"/><ellipse cx="9" cy="0" rx="9" ry="6.5"/><ellipse cx="0" cy="-9" rx="6.5" ry="9"/><ellipse cx="0" cy="9" rx="6.5" ry="9"/>
+        </g>
+        <circle r="3.4" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main class="app" id="app">
+
+    <!-- ① トップ:木箱の三本の水引 -->
+    <section class="screen screen-top" id="screenTop" aria-labelledby="mainTitle">
+      <h1 class="sr-only" id="mainTitle">結守のご縁むすび|今のご縁占い</h1>
+      <p class="sr-only">今、心に浮かぶご縁をひとつ思い浮かべて。気になる糸を選んでおくれ。</p>
+
+      <div class="stage" id="stage">
+        <img class="hero-img" id="heroImg" src="assets/hero/box.jpg" alt="桜の蒔絵の木箱に、朱・藍・金の三本の水引が並んでいる" decoding="async">
+        <!-- 水引ボタンは script.js が作ります -->
+        <noscript><p class="noscript">この占いはJavaScriptをオンにしてお使いください。</p></noscript>
+      </div>
+
+      <p class="hint" id="hint"><span class="hint-knot" aria-hidden="true"><svg><use href="#mini-knot"/></svg></span>水引をひとつ、そっとタップ<span class="hint-knot" aria-hidden="true"><svg><use href="#mini-knot"/></svg></span></p>
+      <p class="free">無料・何度でも引けますえ</p>
+    </section>
+
+    <!-- ② 結果(画像の質感はそのまま、文字だけHTMLで重ねる) -->
+    <section class="screen screen-result" id="screenResult" aria-live="polite" hidden>
+      <article class="card" id="card" data-color="shu">
+        <img class="card-top" id="cardTop" alt="">
+        <img class="card-bottom" id="cardBottom" alt="" aria-hidden="true">
+        <div class="card-sizer" aria-hidden="true"></div>
+        <div class="card-in">
+          <p class="brand">結守のご縁むすび</p>
+          <p class="thread-name"><span class="tn-line" aria-hidden="true"></span><svg class="orn" aria-hidden="true"><use href="#mini-knot"/></svg><span class="tn-text" id="threadName">朱の糸</span><svg class="orn" aria-hidden="true"><use href="#mini-knot"/></svg><span class="tn-line" aria-hidden="true"></span></p>
+          <h2 class="oracle-title" id="resultTitle" tabindex="-1"><span></span></h2>
+          <p class="message" id="resultMessage"></p>
+          <div class="rule" aria-hidden="true"><svg class="orn"><use href="#mini-knot"/></svg></div>
+          <p class="obaa-label">おばあからのお告げ</p>
+          <p class="oracle" id="resultOracle"></p>
+        </div>
+      </article>
+
+      <div class="actions">
+        <button type="button" class="again" id="againBtn">もう一度ご縁むすびを引く</button>
+        <p class="note">この占いは楽しみのためのものどす。未来や人の気持ちを言い切るもんやあらへん。</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="config.js"></script>
+  <script src="results.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
