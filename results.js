@@ -6,31 +6,31 @@
        title   … 結果タイトル
        message … 短い説明
        oracle  … おばあからのお告げ本文(「」も文章の一部として書いてあります)
-       image   … 結果画面の上半分の画像(動物と水引)。assets/animals/ の同じ名前のファイルを上書きすると入れ替わります
+       image   … 結果画面の上半分の画像(動物と水引)。 の同じ名前のファイルを上書きすると入れ替わります
    ★ 選んだ糸の色と同じグループの5種類からだけ、ランダムに1つ表示されます(他の色は混ざりません)。
    ★ カードの高さは文章の長さに合わせて自動で伸びます。 */
 window.GOEN_RESULTS = {
   shu: {
     name: "朱の糸",
-    card: { mid: "assets/card/shu-mid.jpg", bottom: "assets/card/shu-bottom.jpg" },
+    card: { mid: "shu-mid.jpg", bottom: "shu-bottom.jpg" },
     items: [
-      { id: "shu-1", color: "shu", image: "assets/animals/shu-1.jpg",
+      { id: "shu-1", color: "shu", image: "shu-1.jpg",
         title: "巡りの縁",
         message: "止まっていたご縁に、再び風が吹くとき。",
         oracle: "「ご縁というのは、不思議なものやねぇ。もう終わったと思っていたつながりが、思いがけず戻ってくることもあるんよ。懐かしい人をふと思い出したら、その気持ちを大切にしておくれ。」" },
-      { id: "shu-2", color: "shu", image: "assets/animals/shu-2.jpg",
+      { id: "shu-2", color: "shu", image: "shu-2.jpg",
         title: "芽吹きの縁",
         message: "まだ知らないご縁が、静かに芽を出すとき。",
         oracle: "「新しいご縁の種が、あんたの近くに落ちているようやね。何気ない会話や、ふとした出会いを大切にしておくれ。今は小さくても、やがて心を温めてくれるご縁になるかもしれんよ。」" },
-      { id: "shu-3", color: "shu", image: "assets/animals/shu-3.jpg",
+      { id: "shu-3", color: "shu", image: "shu-3.jpg",
         title: "ひらく縁",
         message: "迷いの先に、新しい道が見えてくるとき。",
         oracle: "「今まで迷っていたことに、少しずつ答えが見えてきそうやね。大きく変えようとせんでもええんよ。あんたが心から望む方へ、一歩だけ進んでごらん。そこから新しいご縁が動き始めるかもしれんねぇ。」" },
-      { id: "shu-4", color: "shu", image: "assets/animals/shu-4.jpg",
+      { id: "shu-4", color: "shu", image: "shu-4.jpg",
         title: "再び結ぶ縁",
         message: "離れていたご縁に、新しい意味が生まれるとき。",
         oracle: "「離れたからといって、すべてのご縁が消えるわけやないんよ。時間がたって、ようやくわかる気持ちもあるものやねぇ。もう一度つながるにしても、そっと見送るにしても、あんたの心が穏やかになる結び方を選んでおくれ。」" },
-      { id: "shu-5", color: "shu", image: "assets/animals/shu-5.jpg",
+      { id: "shu-5", color: "shu", image: "shu-5.jpg",
         title: "風向きの縁",
         message: "いつもと違う景色の中に、ご縁が待つとき。",
         oracle: "「ご縁の風向きが、少し変わり始めているようやね。これまで気に留めなかった場所や人に、心が向くことがあるかもしれんよ。そんな小さな変化を見逃さんといてな。新しい巡り合わせの始まりかもしれんからね。」" }
@@ -38,25 +38,25 @@ window.GOEN_RESULTS = {
   },
   ai: {
     name: "藍の糸",
-    card: { mid: "assets/card/ai-mid.jpg", bottom: "assets/card/ai-bottom.jpg" },
+    card: { mid: "ai-mid.jpg", bottom: "ai-bottom.jpg" },
     items: [
-      { id: "ai-1", color: "ai", image: "assets/animals/ai-1.jpg",
+      { id: "ai-1", color: "ai", image: "ai-1.jpg",
         title: "結びの縁",
         message: "ふたつの心が、ゆっくり近づいていくとき。",
         oracle: "「今は急いで答えを出さんでもええ時期のようやね。ご縁には、それぞれ育つ速さがあるんよ。何気ないやり取りの中に、相手の本当の優しさが見えてくるかもしれんねぇ。」" },
-      { id: "ai-2", color: "ai", image: "assets/animals/ai-2.jpg",
+      { id: "ai-2", color: "ai", image: "ai-2.jpg",
         title: "頼りの縁",
         message: "差し伸べられた手が、心を支えてくれるとき。",
         oracle: "「いつも頑張っているあんたに、誰かの優しさが届くご縁やね。何でもひとりで抱えんでええんよ。頼ることも、誰かを信じることも、大切なご縁の結び方なんやから。」" },
-      { id: "ai-3", color: "ai", image: "assets/animals/ai-3.jpg",
+      { id: "ai-3", color: "ai", image: "ai-3.jpg",
         title: "ほどきの縁",
         message: "絡まった想いが、少しずつほどけていくとき。",
         oracle: "「心に引っかかっていたことが、少しずつほどけていくようやね。無理に忘れようとせんでもええんよ。時間がたって、違う角度から見えてくることもあるものや。あんたの心を大切にしてな。」" },
-      { id: "ai-4", color: "ai", image: "assets/animals/ai-4.jpg",
+      { id: "ai-4", color: "ai", image: "ai-4.jpg",
         title: "伝わりの縁",
         message: "胸にしまった想いが、言葉になるとき。",
         oracle: "「言えずにいた気持ちが、そっと言葉になるご縁やね。難しいことを話さんでもええんよ。たった一言の『ありがとう』や『会いたかった』が、心の距離を縮めることもあるんやから。」" },
-      { id: "ai-5", color: "ai", image: "assets/animals/ai-5.jpg",
+      { id: "ai-5", color: "ai", image: "ai-5.jpg",
         title: "深まりの縁",
         message: "いつものつながりが、かけがえのない絆になるとき。",
         oracle: "「新しい出会いばかりが、ご縁やないんよ。いつもそばにいてくれる人との間にも、静かに育っているものがあるんやねぇ。何でもない日々の中に、大切なご縁が隠れているかもしれんよ。」" }
@@ -64,25 +64,25 @@ window.GOEN_RESULTS = {
   },
   kin: {
     name: "金の糸",
-    card: { mid: "assets/card/kin-mid.jpg", bottom: "assets/card/kin-bottom.jpg" },
+    card: { mid: "kin-mid.jpg", bottom: "kin-bottom.jpg" },
     items: [
-      { id: "kin-1", color: "kin", image: "assets/animals/kin-1.jpg",
+      { id: "kin-1", color: "kin", image: "kin-1.jpg",
         title: "巡り合わせの縁",
         message: "思いがけない風が、新しい景色を連れてくるとき。",
         oracle: "「思いがけないところから、ええご縁が巡ってきそうやね。何気なく交わした言葉や、ふとした誘いの中に、これからの道を照らすヒントがあるかもしれんよ。心が動いたら、その感覚を大切にしてな。」" },
-      { id: "kin-2", color: "kin", image: "assets/animals/kin-2.jpg",
+      { id: "kin-2", color: "kin", image: "kin-2.jpg",
         title: "実りの縁",
         message: "積み重ねてきたことが、少しずつ形になるとき。",
         oracle: "「これまでこつこつ続けてきたことに、光が当たるご縁やね。すぐに結果が出なくても、積み重ねた時間は消えへんよ。あんたが育ててきたものを、どうか自分でも認めてあげてな。」" },
-      { id: "kin-3", color: "kin", image: "assets/animals/kin-3.jpg",
+      { id: "kin-3", color: "kin", image: "kin-3.jpg",
         title: "見いだしの縁",
         message: "眠っていた才能に、誰かが気づいてくれるとき。",
         oracle: "「あんたが当たり前やと思っていることが、誰かには特別な力に見えることもあるんよ。思いがけない言葉で、自分の良さに気づくかもしれんねぇ。褒めてもらったら、遠慮せず受け取っておくれ。」" },
-      { id: "kin-4", color: "kin", image: "assets/animals/kin-4.jpg",
+      { id: "kin-4", color: "kin", image: "kin-4.jpg",
         title: "授かりの縁",
         message: "人からの厚意が、新しい豊かさを運ぶとき。",
         oracle: "「今は、差し出された優しさを受け取ってもええ時期のようやね。何でも自分だけで頑張らんでええんよ。人とのつながりが、思いがけない助けや喜びを運んでくれることもあるんやから。」" },
-      { id: "kin-5", color: "kin", image: "assets/animals/kin-5.jpg",
+      { id: "kin-5", color: "kin", image: "kin-5.jpg",
         title: "満ちゆく縁",
         message: "身近な幸せが、心を豊かに満たしていくとき。",
         oracle: "「遠くにある幸せを探していると、すぐそばの宝物を見落とすこともあるんよ。あんたの周りには、もう育ち始めている豊かさがあるのかもしれんねぇ。今日は小さな幸せを、ひとつ見つけておくれ。」" }

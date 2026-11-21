@@ -1,11 +1,11 @@
 /* 画面の設定(木箱の画像と、3本の水引のタップ範囲)
-   座標は「木箱画像(assets/hero/box.jpg)」を 674×958 としたときの位置です。
+   座標は「木箱画像(box.jpg)」を 674×958 としたときの位置です。
    画像を差し替えたときは、width/height と各水引の位置を合わせて直してください。
      x,y,w,h … タップできる範囲(左上の位置と、幅・高さ)
      knot    … 水引の結び目の中心(光と結び目のアニメが出る場所) */
 window.GOEN_CONFIG = {
   hero: {
-    image: "assets/hero/box.jpg",
+    image: "box.jpg",
     width: 674,
     height: 958,
     slots: [
