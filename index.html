@@ -2,95 +2,147 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#120d0a">
-<meta name="format-detection" content="telephone=no">
-<title>結守のご縁むすび|今のご縁占い</title>
-<meta name="description" content="京都の町家「結守」のおばあが、今のご縁を読み解く無料のミニ占い。">
-<meta property="og:title" content="結守のご縁むすび|今のご縁占い">
-<meta property="og:description" content="気になる糸を選んでおくれ。">
-<meta property="og:type" content="website">
-<meta property="og:image" content="box.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>結守のおばあ｜ご縁の修繕所　初めての方限定・無料ご縁鑑定</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<style>
+:root{--navy:#10192f;--navy2:#18233f;--gold:#d2ad62;--gold2:#f0d79a;--red:#8e1f26;--red2:#6c1219;--cream:#f7f0e3;--ink:#2b2420}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;background:var(--navy);color:#eee6d6;line-height:2;font-size:16px;-webkit-text-size-adjust:100%;line-break:strict;word-break:auto-phrase;text-wrap:pretty}
+.wrap{max-width:480px;margin:0 auto}
+img{display:block;width:100%;height:auto}
+section{padding:46px 26px}
+.dark{background:var(--navy);color:#eee6d6}
+.light{background:var(--cream);color:var(--ink)}
+.tag{font-size:12px;letter-spacing:.22em;color:var(--gold)}
+.light .tag{color:var(--red)}
+h2{font-size:22px;line-height:1.7;font-weight:800;margin:6px 0 18px}
+.dark h2{color:#fff}
+p{font-size:14.5px;margin-bottom:14px;line-height:2.05}
+.k{display:inline-block}
+.sign{text-align:right;font-size:14px;letter-spacing:.1em;margin-top:6px}
+.cta{display:block;margin:26px 0 0;text-align:center;text-decoration:none;color:var(--gold2);font-weight:800;font-size:18px;letter-spacing:.06em;padding:18px 12px;border-radius:10px;background:linear-gradient(#a52a32,var(--red2));border:2px solid var(--gold);box-shadow:0 4px 0 #3f0a0f,0 8px 18px rgba(0,0,0,.3)}
+.cta small{display:block;font-size:11px;color:#f3dcb0;font-weight:400;letter-spacing:.1em;margin-bottom:1px}
+.cnote{text-align:center;font-size:12px;margin-top:12px;color:#a99f8e}
+.light .cnote{color:#85796a}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <div class="lantern" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="petals" id="petals" aria-hidden="true"></div>
+<div class="wrap">
 
-  <!-- 飾り用の部品(桜・結び) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-    <defs>
-      <radialGradient id="petalG" cx="50%" cy="85%" r="95%">
-        <stop offset="0" stop-color="#e98aa0"/><stop offset=".55" stop-color="#f6c3cf"/><stop offset="1" stop-color="#fff3f5"/>
-      </radialGradient>
-      <symbol id="blossom" viewBox="-50 -50 100 100">
-        <g id="petals5">
-          <path id="pt" d="M0 -4 C-14 -16 -20 -34 -9 -43 C-4 -41 -1 -38 0 -34 C1 -38 4 -41 9 -43 C20 -34 14 -16 0 -4Z" fill="url(#petalG)" stroke="#d9788f" stroke-width=".8"/>
-          <use href="#pt" transform="rotate(72)"/><use href="#pt" transform="rotate(144)"/><use href="#pt" transform="rotate(216)"/><use href="#pt" transform="rotate(288)"/>
-        </g>
-        <g stroke="#c8556f" stroke-width="1" stroke-linecap="round" fill="none">
-          <path d="M0 0 L0 -14"/><path d="M0 0 L12 -8"/><path d="M0 0 L-12 -8"/><path d="M0 0 L8 11"/><path d="M0 0 L-8 11"/>
-        </g>
-        <g fill="#e8b24a"><circle cx="0" cy="-15" r="2.2"/><circle cx="13" cy="-9" r="2.2"/><circle cx="-13" cy="-9" r="2.2"/><circle cx="9" cy="12" r="2.2"/><circle cx="-9" cy="12" r="2.2"/></g>
-        <circle r="3.5" fill="#d9788f"/>
-      </symbol>
-      <symbol id="mini-knot" viewBox="-20 -20 40 40">
-        <g fill="none" stroke="currentColor" stroke-width="2.6">
-          <ellipse cx="-9" cy="0" rx="9" ry="6.5"/><ellipse cx="9" cy="0" rx="9" ry="6.5"/><ellipse cx="0" cy="-9" rx="6.5" ry="9"/><ellipse cx="0" cy="9" rx="6.5" ry="9"/>
-        </g>
-        <circle r="3.4" fill="currentColor"/>
-      </symbol>
-    </defs>
-  </svg>
+<!-- 1 ヒーロー（濃紺） -->
+<style>
+.hero{padding:0 0 40px}
+.hero img{aspect-ratio:1170/598;object-fit:cover}
+.hero .body{padding:30px 26px 0;text-align:center}
+.hero .mark{font-size:12px;letter-spacing:.3em;color:var(--gold)}
+.hero h1{font-size:25px;line-height:1.7;font-weight:800;margin:14px 0;color:#fff}
+.hero .body p{color:#d9cfbb}
+.hero .body p span{border-bottom:1px solid var(--gold)}
+</style>
+<section class="dark hero">
+  <img src="hero.jpg" alt="京都の店先に立つ結守のおばあ">
+  <div class="body">
+    <div class="mark">結守のおばあ ｜ ご縁の修繕所</div>
+    <h1>人も運もお金も、<br>ご縁の糸でつながっとる。</h1>
+    <p><span class="k">うまくいかんのは、</span><span class="k">あんたが悪いんやない。</span><br><span class="k">糸が少し、</span><span class="k"><span>絡まっとるだけどす。</span></span></p>
+    <a class="cta" href="https://lin.ee/VzcuByI"><small>初めての方限定</small>ご縁鑑定（無料）を受ける ▶</a>
+    <p class="cnote">LINEを友だち追加して、ご相談ください。</p>
+  </div>
+</section>
 
-  <main class="app" id="app">
+<!-- 3 悩み（濃紺） -->
+<style>
+.worry ul{list-style:none;display:grid;gap:14px;margin:6px 0 24px}
+.worry li{border-left:3px solid var(--red);padding:2px 0 2px 14px;font-size:14.5px;line-height:1.8}
+</style>
+<section class="light worry">
+  <div class="tag">こんな気持ち</div>
+  <h2>誰にも言えない、<br>ご縁の悩みはありませんか？</h2>
+  <ul>
+    <li>頑張るほど、相手との距離が遠くなる</li>
+    <li><span class="k">職場で気を張って、</span><span class="k">帰っても気持ちが戻らない</span></li>
+    <li><span class="k">同じような人間関係を、</span><span class="k">何度もくり返してしまって苦しい</span></li>
+    <li><span class="k">家族を優先して、</span><span class="k">自分のことは後回しにしている</span></li>
+    <li><span class="k">「自分が悪い」と、</span><span class="k">最後は自分を責めてしまう</span></li>
+  </ul>
+  <p>うまく言葉にならんでも、大丈夫どす。<br><span class="k">いちばん気になっとるご縁から、</span><span class="k">おばあに話してみてな。</span></p>
+</section>
 
-    <!-- ① トップ:木箱の三本の水引 -->
-    <section class="screen screen-top" id="screenTop" aria-labelledby="mainTitle">
-      <h1 class="sr-only" id="mainTitle">結守のご縁むすび|今のご縁占い</h1>
-      <p class="sr-only">今、心に浮かぶご縁をひとつ思い浮かべて。気になる糸を選んでおくれ。</p>
+<!-- 無料ご縁鑑定（濃紺・縦ライン） -->
+<style>
+.free .lead{margin-bottom:22px}
+.free .line{border-left:3px solid var(--gold);padding:2px 0 2px 20px}
+.free .item{margin:0 0 24px}
+.free .item h3{font-size:16.5px;color:var(--gold);font-weight:800;letter-spacing:.06em;margin-bottom:4px}
+.free .item p{margin:0;font-size:14.5px;color:#e7dfce}
+.free .item img{width:110px;border-radius:6px;margin-top:12px}
+.free .item ol{padding-left:1.3em;font-size:14.5px;line-height:1.95;color:#e7dfce}
+.free .small{font-size:12px;color:#a99f8e;line-height:1.8;margin:18px 0 0}
+</style>
+<section class="dark free" id="free">
+  <div class="tag">初めての方限定</div>
+  <h2>まずは、あんたのご縁を<br>無料で視させてな。</h2>
+  <p class="lead"><span class="k">これまで紹介だけで続けてきた結守が、</span><span class="k">初めて、</span><span class="k">どなたにも扉を開きます。</span><span class="k">その記念に、</span><span class="k">初めての方のご縁を<b>無料で</b>視させてもらいます。</span></p>
+  <div class="line">
+    <div class="item">
+      <h3>無料ご縁鑑定</h3>
+      <p><span class="k">なんで今、</span><span class="k">こんなにご縁が絡まってしまうのか。</span><span class="k">この流れは続くのか、</span><span class="k">ほどけていくのか。</span><span class="k">これからどう動いたらええのか。</span><br><span class="k">気になるご縁をひとつ送ってくれたら、</span><span class="k">おばあが視てお返事します。</span></p>
+    </div>
+    <div class="item">
+      <h3>開運の待受</h3>
+      <p><span class="k">おばあが願いを込めた、</span><span class="k">開運の待ち受け画像を贈ります。</span></p>
+      <img src="machiuke.jpg" alt="ぼかしを入れた開運の待ち受け画像" loading="lazy">
+    </div>
+    <div class="item">
+      <h3>限定情報</h3>
+      <p><span class="k">限定企画や開運日のお知らせを、</span><span class="k">LINEでお届けします。</span></p>
+    </div>
+    <div class="item" style="margin-bottom:6px">
+      <h3>受け取り方</h3>
+      <ol>
+        <li>下のボタンから、おばあのLINEに入る</li>
+        <li><span class="k">届いた用紙に、</span><span class="k">気になるご縁をひとつ書いて送る</span></li>
+        <li>おばあが視て、LINEでお返事する</li>
+      </ol>
+    </div>
+  </div>
+  <a class="cta" href="https://lin.ee/VzcuByI"><small>初めての方限定</small>ご縁鑑定（無料）を受ける ▶</a>
+  <p class="cnote">LINEを友だち追加して、ご相談ください。</p>
+  <p class="small">※お一人様1回までです。<span class="k">鑑定は未来を断定するものではなく、</span><span class="k">気持ちを整えるための参考として</span><span class="k">お受け取りください。</span></p>
+</section>
 
-      <div class="stage" id="stage">
-        <img class="hero-img" id="heroImg" src="box.jpg" alt="桜の蒔絵の木箱に、朱・藍・金の三本の水引が並んでいる" decoding="async">
-        <!-- 水引ボタンは script.js が作ります -->
-        <noscript><p class="noscript">この占いはJavaScriptをオンにしてお使いください。</p></noscript>
-      </div>
+<!-- 2 自己紹介（クリーム） -->
+<section class="light">
+  <div class="tag">おばあのこと</div>
+  <h2>京都の町家で、<br>ご縁を視てきました。</h2>
+  <p>結守のおばあです。</p>
+  <p><span class="k">代々ご縁を視てきた家に生まれて、</span><span class="k">着物を繕いながら、</span><span class="k">長年、人のご縁に向き合ってきました。</span></p>
+  <p><span class="k">今までは、</span><span class="k">ご紹介のお客さんだけ。</span><span class="k">一見さんは、</span><span class="k">お断りしとった。</span></p>
+  <p><span class="k">けど、</span><span class="k">初めて来てくれはったお客さんが、</span><span class="k">こう言うてくれたんや。</span><br><span class="k">「ここに来るまで、</span><span class="k">ずっと悩んでました。</span><span class="k">やっと視てもらえて、</span><span class="k">嬉しいです」て。</span></p>
+  <p><span class="k">ほんまに視てほしい人との縁を、</span><span class="k">取りこぼしとるんやないか。</span><br><span class="k">そう思うて、</span><span class="k">初めて扉を開くことにしました。</span></p>
+  <div class="sign">結守のおばあ</div>
+</section>
 
-      <p class="hint" id="hint"><span class="hint-knot" aria-hidden="true"><svg><use href="#mini-knot"/></svg></span>水引をひとつ、そっとタップ<span class="hint-knot" aria-hidden="true"><svg><use href="#mini-knot"/></svg></span></p>
-      <p class="free">無料・何度でも引けますえ</p>
-    </section>
+<!-- 5 おわり（濃紺） -->
+<style>
+.end{text-align:center;padding:52px 26px 36px;background:var(--navy) radial-gradient(circle at 50% 100%,#2a1f2a,transparent 70%)}
+.end .av{width:112px;height:112px;border-radius:50%;border:3px solid var(--gold);overflow:hidden;margin:0 auto 18px}
+.end .av img{height:100%;object-fit:cover}
+.end h2{margin-bottom:12px}
+footer{text-align:center;padding:22px 24px 30px;font-size:13px;letter-spacing:.2em;color:#a99f8e;background:#0b1224}
+</style>
+<section class="dark end" id="line">
+  <div class="av"><img src="avatar.jpg" alt="結守のおばあ"></div>
+  <h2>ご縁を感じたら、<br>下から入っておいでやす。</h2>
+  <p style="color:#d9cfbb">ゆっくりでええんよ。<br><span class="k">絡まった糸は、</span><span class="k">おばあと一緒にほどいていこな。</span></p>
+  <a class="cta" href="https://lin.ee/VzcuByI"><small>初めての方限定</small>ご縁鑑定（無料）を受ける ▶</a>
+  <p class="cnote">LINEを友だち追加して、ご相談ください。</p>
+</section>
+<footer>結守のおばあ</footer>
 
-    <!-- ② 結果(画像の質感はそのまま、文字だけHTMLで重ねる) -->
-    <section class="screen screen-result" id="screenResult" aria-live="polite" hidden>
-      <article class="card" id="card" data-color="shu">
-        <img class="card-top" id="cardTop" alt="">
-        <img class="card-bottom" id="cardBottom" alt="" aria-hidden="true">
-        <div class="card-sizer" aria-hidden="true"></div>
-        <div class="card-in">
-          <p class="brand">結守のご縁むすび</p>
-          <p class="thread-name"><span class="tn-line" aria-hidden="true"></span><svg class="orn" aria-hidden="true"><use href="#mini-knot"/></svg><span class="tn-text" id="threadName">朱の糸</span><svg class="orn" aria-hidden="true"><use href="#mini-knot"/></svg><span class="tn-line" aria-hidden="true"></span></p>
-          <h2 class="oracle-title" id="resultTitle" tabindex="-1"><span></span></h2>
-          <p class="message" id="resultMessage"></p>
-          <div class="rule" aria-hidden="true"><svg class="orn"><use href="#mini-knot"/></svg></div>
-          <p class="obaa-label">おばあからのお告げ</p>
-          <p class="oracle" id="resultOracle"></p>
-        </div>
-      </article>
-
-      <div class="actions">
-        <button type="button" class="again" id="againBtn">もう一度ご縁むすびを引く</button>
-        <p class="note">この占いは楽しみのためのものどす。未来や人の気持ちを言い切るもんやあらへん。</p>
-      </div>
-    </section>
-
-  </main>
-
-  <script src="config.js"></script>
-  <script src="results.js"></script>
-  <script src="script.js"></script>
+</div>
 </body>
 </html>
